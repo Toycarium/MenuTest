@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="vMenu2.Client/vMenu2.Client.csproj" />
+  <Project Path="vMenu2.Server/vMenu2.Server.csproj" />
+</Solution>
